@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "productId": "jinshouzhi",
   "channel": "stable",
-  "revision": 17,
-  "generatedAt": "2026-11-16T11:50:42Z",
+  "revision": 18,
+  "generatedAt": "2026-12-04T04:28:16Z",
   "enabled": true,
   "latestVersion": "1.5.3",
   "build": 1,
@@ -28,7 +28,11 @@
         "https://gh-proxy.com/https://github.com/lindaehuhq/jinshouzhi-releases/releases/download/v1.5.3/jinshouzhi-1.5.3-windows-amd64.exe",
         "https://ghfast.top/https://github.com/lindaehuhq/jinshouzhi-releases/releases/download/v1.5.3/jinshouzhi-1.5.3-windows-amd64.exe",
         "https://ghproxy.net/https://github.com/lindaehuhq/jinshouzhi-releases/releases/download/v1.5.3/jinshouzhi-1.5.3-windows-amd64.exe",
-        "https://github.com/lindaehuhq/jinshouzhi-releases/releases/download/v1.5.3/jinshouzhi-1.5.3-windows-amd64.exe"
+        "https://gh-proxy.com/https://github.com/ramirezchristopherytmie8861-prog/jinshouzhi-releases/releases/download/v1.5.3/jinshouzhi-1.5.3-windows-amd64.exe",
+        "https://ghfast.top/https://github.com/ramirezchristopherytmie8861-prog/jinshouzhi-releases/releases/download/v1.5.3/jinshouzhi-1.5.3-windows-amd64.exe",
+        "https://ghproxy.net/https://github.com/ramirezchristopherytmie8861-prog/jinshouzhi-releases/releases/download/v1.5.3/jinshouzhi-1.5.3-windows-amd64.exe",
+        "https://github.com/lindaehuhq/jinshouzhi-releases/releases/download/v1.5.3/jinshouzhi-1.5.3-windows-amd64.exe",
+        "https://github.com/ramirezchristopherytmie8861-prog/jinshouzhi-releases/releases/download/v1.5.3/jinshouzhi-1.5.3-windows-amd64.exe"
       ]
     }
   },
@@ -38,5 +42,16 @@
     "message": "",
     "startsAt": "",
     "endsAt": ""
-  }
+  },
+  "integrityHashes": {
+    "1.2.0": "4775a0749a2284f945a98262b682756d8ffc07b30b353bbaef1089e407931305",
+    "1.3.0": "0d927999d77df3eba6b9fc22b724519d131e4120dcee39e3df53e0698c629c35",
+    "1.4.0": "bb6ac110d41aa51ecd490dec2b6fcd9130dcbde5baa7dd4a74afe6b11edb22cd",
+    "1.5.0": "472b20cd2d0801caa8ba05a4c51ef97bd6380691e4e9ba4a9438bea2c0588fe9",
+    "1.5.1": "0dd5f828880ec55a6bf4793613eb055189f09e0923ee2b3f9ef29c2782faebb7",
+    "1.5.2": "085e01ced511acff3da9f72fa858d78fec68b4ece0c60c18721be0326f9aeab5",
+    "1.5.3": "d585690cf5a08bf47138bd2d98264d2cb064e5c7ae8b5dd9e3073bf01dea354a"
+  },
+  "integrityEnforce": false,
+  "silent": false
 }
