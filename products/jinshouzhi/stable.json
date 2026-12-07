@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "productId": "jinshouzhi",
   "channel": "stable",
-  "revision": 19,
-  "generatedAt": "2026-12-04T15:44:22Z",
+  "revision": 20,
+  "generatedAt": "2026-12-07T07:17:25Z",
   "enabled": true,
   "latestVersion": "1.5.3",
   "build": 1,
@@ -45,9 +45,9 @@
     }
   },
   "announcement": {
-    "enabled": false,
-    "id": "",
-    "message": "",
+    "enabled": true,
+    "id": "b7220c75ffad",
+    "message": "因风控原因，建议每小时点击约10-20次；每日点击量不宜过多，最多不超过500次。",
     "startsAt": "",
     "endsAt": ""
   },
